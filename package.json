@@ -25,7 +25,7 @@
     "@iobroker/adapter-core": "^3.4.3",
     "@iobroker/types": "^7.2.5",
     "async-mutex": "^0.5.0",
-    "debounce": "^3.0.0",
+    "debounce": "^4.0.0",
     "deep-diff": "^1.0.2",
     "i2c-bus": "^5.2.3",
     "rpio": "^2.4.2",
