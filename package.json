@@ -36,7 +36,7 @@
     "@iobroker/eslint-config": "^2.3.4",
     "@iobroker/testing": "^6.3.1",
     "@tsconfig/node24": "^24.0.5",
-    "@tsconfig/strictest": "^2.0.8",
+    "@tsconfig/strictest": "^2.0.9",
     "@types/deep-diff": "^1.0.5",
     "@types/i2c-bus": "^5.1.2",
     "@types/iobroker": "npm:@iobroker/types@^7.2.5",
