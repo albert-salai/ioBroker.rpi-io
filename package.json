@@ -40,7 +40,7 @@
     "@types/deep-diff": "^1.0.5",
     "@types/i2c-bus": "^5.1.2",
     "@types/iobroker": "npm:@iobroker/types@^7.2.5",
-    "@types/node": "^24.19.2",
+    "@types/node": "^24.19.4",
     "@types/rpio": "^2.4.6",
     "@types/sprintf-js": "^1.1.4",
     "rimraf": "^6.1.4",
