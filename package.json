@@ -45,7 +45,7 @@
     "@types/sprintf-js": "^1.1.4",
     "rimraf": "^6.1.4",
     "source-map-support": "^0.5.21",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "typescript": "~6.0.3",
     "typescript-eslint": "^8.72.1"
   },
